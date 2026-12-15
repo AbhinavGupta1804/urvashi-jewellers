@@ -1,0 +1,60 @@
+.experience {
+  background:
+    linear-gradient(180deg, var(--paper), #fff7ea 40%, var(--paper-warm));
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.experience-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 13rem;
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.7);
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease),
+    background 0.4s var(--ease);
+}
+
+.experience-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(107, 30, 35, 0.28);
+  background: var(--white);
+}
+
+.experience-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 500;
+  margin-bottom: 0.55rem;
+}
+
+.experience-card p {
+  color: var(--ink-soft);
+  font-weight: 300;
+  flex: 1;
+}
+
+.experience-card span {
+  margin-top: 1.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--wine);
+}
+
+@media (max-width: 900px) {
+  .experience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+}

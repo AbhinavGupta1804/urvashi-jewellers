@@ -1,0 +1,635 @@
+[
+  {
+    "name": "Aarohi Diamond Studs",
+    "category": "Earrings",
+    "description": "Classic round diamond studs in yellow gold.",
+    "sku": "UJ-EAR-001",
+    "metal": "18K Yellow Gold",
+    "materials": [
+      "Yellow Gold",
+      "Diamond"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 42890,
+    "originalPrice": 52990,
+    "images": [
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "2.40 g",
+    "grossWeight": "2.90 g",
+    "metalType": "Diamond"
+  },
+  {
+    "name": "Noor Drop Earrings",
+    "category": "Earrings",
+    "description": "Graceful drops for festive evenings.",
+    "sku": "UJ-EAR-002",
+    "metal": "18K Rose Gold",
+    "materials": [
+      "Rose Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 61200,
+    "originalPrice": 72000,
+    "images": [
+      "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "2.40 g",
+    "grossWeight": "2.90 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Ira Pearl Hoops",
+    "category": "Earrings",
+    "description": "Lightweight hoops with pearl accents.",
+    "sku": "UJ-EAR-003",
+    "metal": "14K Yellow Gold",
+    "materials": [
+      "Yellow Gold",
+      "Pearl"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 28450,
+    "originalPrice": 32900,
+    "images": [
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "2.40 g",
+    "grossWeight": "2.90 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Meher Solitaire Ring",
+    "category": "Finger Rings",
+    "description": "Brilliant solitaire with a refined band.",
+    "sku": "UJ-RNG-001",
+    "metal": "Platinum",
+    "materials": [
+      "Platinum",
+      "Diamond"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 118500,
+    "originalPrice": 139000,
+    "images": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "3.10 g",
+    "grossWeight": "3.60 g",
+    "metalType": "Diamond"
+  },
+  {
+    "name": "Flora \u00c9toile Ring",
+    "category": "Finger Rings",
+    "description": "Floral diamond setting for everyday sparkle.",
+    "sku": "UJ-RNG-002",
+    "metal": "18K White Gold",
+    "materials": [
+      "White Gold",
+      "Diamond"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "price": 74500,
+    "originalPrice": 89000,
+    "images": [
+      "https://images.unsplash.com/photo-1603561596112-0a132b757442?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "3.10 g",
+    "grossWeight": "3.60 g",
+    "metalType": "Diamond"
+  },
+  {
+    "name": "Amora Trinity Ring",
+    "category": "Finger Rings",
+    "description": "Three-stone design in warm gold.",
+    "sku": "UJ-RNG-003",
+    "metal": "18K Yellow Gold",
+    "materials": [
+      "Yellow Gold",
+      "Diamond"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 96500,
+    "originalPrice": 112000,
+    "images": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "3.10 g",
+    "grossWeight": "3.60 g",
+    "metalType": "Diamond"
+  },
+  {
+    "name": "Celestia Lattice Ring",
+    "category": "Finger Rings",
+    "description": "Intricate lattice band with micro-set diamonds.",
+    "sku": "UJ-RNG-004",
+    "metal": "18K Rose Gold",
+    "materials": [
+      "Rose Gold",
+      "Diamond"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "price": 68200,
+    "originalPrice": 78000,
+    "images": [
+      "https://images.unsplash.com/photo-1603561596112-0a132b757442?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "3.10 g",
+    "grossWeight": "3.60 g",
+    "metalType": "Diamond"
+  },
+  {
+    "name": "Saanvi Pearl Pendant",
+    "category": "Pendants",
+    "description": "Elegant pearl drop on a fine chain.",
+    "sku": "UJ-PEN-001",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold",
+      "Pearl"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 45500,
+    "originalPrice": 52000,
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "2.80 g",
+    "grossWeight": "3.40 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Veda Diamond Pendant",
+    "category": "Pendants",
+    "description": "Modern geometric pendant with diamonds.",
+    "sku": "UJ-PEN-002",
+    "metal": "18K White Gold",
+    "materials": [
+      "White Gold",
+      "Diamond"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 53800,
+    "originalPrice": 61000,
+    "images": [
+      "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "2.80 g",
+    "grossWeight": "3.40 g",
+    "metalType": "Diamond"
+  },
+  {
+    "name": "Anvi Heart Pendant",
+    "category": "Pendants",
+    "description": "Delicate heart motif for gifting.",
+    "sku": "UJ-PEN-003",
+    "metal": "18K Yellow Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 31200,
+    "originalPrice": 36500,
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "2.80 g",
+    "grossWeight": "3.40 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Shubh Mangalsutra",
+    "category": "Mangalsutra",
+    "description": "Traditional black beads with gold pendant.",
+    "sku": "UJ-MNG-001",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "16 inch",
+      "18 inch"
+    ],
+    "price": 78500,
+    "originalPrice": 89000,
+    "images": [
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "6.50 g",
+    "grossWeight": "7.80 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Station Mangalsutra",
+    "category": "Mangalsutra",
+    "description": "Contemporary station style for daily wear.",
+    "sku": "UJ-MNG-002",
+    "metal": "18K Yellow Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "16 inch",
+      "18 inch"
+    ],
+    "price": 64200,
+    "originalPrice": 72000,
+    "images": [
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "6.50 g",
+    "grossWeight": "7.80 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Royal Mayura Bracelet",
+    "category": "Bracelets",
+    "description": "Peacock-inspired bracelet with gem accents.",
+    "sku": "UJ-BRC-001",
+    "metal": "18K Yellow Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "2.2",
+      "2.4",
+      "2.6"
+    ],
+    "price": 89200,
+    "originalPrice": 104000,
+    "images": [
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "8.20 g",
+    "grossWeight": "9.50 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Noor Tennis Bracelet",
+    "category": "Bracelets",
+    "description": "Line of diamonds for a refined finish.",
+    "sku": "UJ-BRC-002",
+    "metal": "18K White Gold",
+    "materials": [
+      "White Gold",
+      "Diamond"
+    ],
+    "sizes": [
+      "2.2",
+      "2.4",
+      "2.6"
+    ],
+    "price": 156000,
+    "originalPrice": 178000,
+    "images": [
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "8.20 g",
+    "grossWeight": "9.50 g",
+    "metalType": "Diamond"
+  },
+  {
+    "name": "Kavya Gold Bangles",
+    "category": "Bangles",
+    "description": "Pair of classic hollow gold bangles.",
+    "sku": "UJ-BNG-001",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "2.4",
+      "2.6",
+      "2.8"
+    ],
+    "price": 128500,
+    "originalPrice": 142000,
+    "images": [
+      "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "12.00 g",
+    "grossWeight": "13.50 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Ritu Stack Bangles",
+    "category": "Bangles",
+    "description": "Stackable set with carved detailing.",
+    "sku": "UJ-BNG-002",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "2.4",
+      "2.6",
+      "2.8"
+    ],
+    "price": 98500,
+    "originalPrice": 112000,
+    "images": [
+      "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "12.00 g",
+    "grossWeight": "13.50 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Ayaan Rope Chain",
+    "category": "Chains",
+    "description": "Solid rope chain for everyday layering.",
+    "sku": "UJ-CHN-001",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "18 inch",
+      "20 inch",
+      "22 inch"
+    ],
+    "price": 72400,
+    "originalPrice": 81000,
+    "images": [
+      "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "7.50 g",
+    "grossWeight": "8.40 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Zara Figaro Chain",
+    "category": "Chains",
+    "description": "Polished figaro links in yellow gold.",
+    "sku": "UJ-CHN-002",
+    "metal": "18K Yellow Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "18 inch",
+      "20 inch"
+    ],
+    "price": 54800,
+    "originalPrice": 62000,
+    "images": [
+      "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "7.50 g",
+    "grossWeight": "8.40 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Rajrani Long Haar",
+    "category": "Long Haar",
+    "description": "Bridal long haar with layered gold motifs.",
+    "sku": "UJ-LHR-001",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 285000,
+    "originalPrice": 325000,
+    "images": [
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "28.00 g",
+    "grossWeight": "32.00 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Padma Bridal Haar",
+    "category": "Long Haar",
+    "description": "Temple-inspired long haar for weddings.",
+    "sku": "UJ-LHR-002",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 312000,
+    "originalPrice": 360000,
+    "images": [
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "28.00 g",
+    "grossWeight": "32.00 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Meena Long Haar Set",
+    "category": "Long Haar",
+    "description": "Complete haar set with matching earrings.",
+    "sku": "UJ-LHR-003",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 268000,
+    "originalPrice": 299000,
+    "images": [
+      "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "28.00 g",
+    "grossWeight": "32.00 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Sitara Short Haar",
+    "category": "Short Haar",
+    "description": "Compact bridal haar for intimate ceremonies.",
+    "sku": "UJ-SHR-001",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 168000,
+    "originalPrice": 192000,
+    "images": [
+      "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "18.50 g",
+    "grossWeight": "21.00 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Anika Short Haar",
+    "category": "Short Haar",
+    "description": "Lightweight short haar with floral work.",
+    "sku": "UJ-SHR-002",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 142500,
+    "originalPrice": 165000,
+    "images": [
+      "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "18.50 g",
+    "grossWeight": "21.00 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Heera Short Haar Set",
+    "category": "Short Haar",
+    "description": "Diamond-accented short haar ensemble.",
+    "sku": "UJ-SHR-003",
+    "metal": "18K Yellow Gold",
+    "materials": [
+      "Yellow Gold",
+      "Diamond"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 198000,
+    "originalPrice": 225000,
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "published": true,
+    "netWeight": "18.50 g",
+    "grossWeight": "21.00 g",
+    "metalType": "Diamond"
+  },
+  {
+    "name": "Noor Choker Set",
+    "category": "Choker Set",
+    "description": "Close-fit choker with matching drops.",
+    "sku": "UJ-CHK-001",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 215000,
+    "originalPrice": 248000,
+    "images": [
+      "https://images.pexels.com/photos/6387626/pexels-photo-6387626.jpeg?auto=compress&cs=tinysrgb&w=900"
+    ],
+    "published": true,
+    "netWeight": "22.00 g",
+    "grossWeight": "25.50 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Lavanya Choker Set",
+    "category": "Choker Set",
+    "description": "Statement bridal choker with pearls.",
+    "sku": "UJ-CHK-002",
+    "metal": "22K Gold",
+    "materials": [
+      "Yellow Gold",
+      "Pearl"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 236000,
+    "originalPrice": 275000,
+    "images": [
+      "https://images.pexels.com/photos/1191531/pexels-photo-1191531.jpeg?auto=compress&cs=tinysrgb&w=900"
+    ],
+    "published": true,
+    "netWeight": "22.00 g",
+    "grossWeight": "25.50 g",
+    "metalType": "Gold"
+  },
+  {
+    "name": "Tara Diamond Choker",
+    "category": "Choker Set",
+    "description": "Contemporary diamond choker set.",
+    "sku": "UJ-CHK-003",
+    "metal": "18K White Gold",
+    "materials": [
+      "White Gold",
+      "Diamond"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "price": 189000,
+    "originalPrice": 220000,
+    "images": [
+      "https://images.pexels.com/photos/1454171/pexels-photo-1454171.jpeg?auto=compress&cs=tinysrgb&w=900"
+    ],
+    "published": true,
+    "netWeight": "22.00 g",
+    "grossWeight": "25.50 g",
+    "metalType": "Diamond"
+  }
+]

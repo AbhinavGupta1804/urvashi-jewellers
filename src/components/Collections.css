@@ -1,0 +1,111 @@
+.collections {
+  background:
+    linear-gradient(180deg, var(--paper-warm), var(--mist) 45%, var(--paper));
+}
+
+.occasion-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.occasion-card {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  color: var(--white);
+}
+
+.occasion-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+
+.occasion-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 35%, rgba(28, 20, 18, 0.72));
+}
+
+.occasion-card span {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+}
+
+.occasion-card:hover img {
+  transform: scale(1.07);
+}
+
+.collection-spotlight {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr;
+  gap: 1rem;
+  min-height: 28rem;
+}
+
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 22rem;
+  color: var(--white);
+}
+
+.spotlight-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease);
+}
+
+.spotlight-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(28, 20, 18, 0.05), rgba(28, 20, 18, 0.7));
+}
+
+.spotlight-copy {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 2;
+  padding: 1.5rem;
+}
+
+.spotlight-copy h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 500;
+}
+
+.spotlight-copy p {
+  margin: 0.45rem 0 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 300;
+  max-width: 22rem;
+}
+
+.spotlight-card:hover img {
+  transform: scale(1.06);
+}
+
+@media (max-width: 900px) {
+  .occasion-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .collection-spotlight {
+    grid-template-columns: 1fr;
+  }
+}
