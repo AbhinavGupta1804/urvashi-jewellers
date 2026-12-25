@@ -1,37 +1,56 @@
 import './Experience.css'
 
-const actions = [
-  { title: 'Visit Our Store', text: 'Find a boutique near you for a personal viewing.' },
-  { title: 'Book Appointment', text: 'Reserve time with our jewellery consultants.' },
-  { title: 'Talk to an Expert', text: 'Get guidance on design, purity and sizing.' },
-  { title: 'Old Gold Exchange', text: 'Exchange your gold with transparent valuation.' },
-]
+const WHATSAPP_NUMBER = '918602855230'
+const WHATSAPP_MESSAGE = encodeURIComponent(
+  'Hi Urvashi Jewellers, I would like to talk to your jewellery expert.',
+)
+const BOOKING_URL = 'https://cal.com/ojas-soni-f8zeok/jewellery-consultation'
 
 export default function Experience() {
+  const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`
+
   return (
     <section className="section experience" id="experience">
-      <div className="container">
-        <div className="section-head reveal">
-          <p className="section-eyebrow">Urvashi experience</p>
-          <h2 className="section-title">Find a boutique or book a consultation</h2>
-          <p className="section-sub">
-            Whether you are choosing bridal jewellery or a thoughtful gift, we are here to guide you.
-          </p>
+      <div className="container experience-layout reveal">
+        <div className="experience-photo">
+          <img
+            src="/expert.jpg"
+            alt="Urvashi Jewellers jewellery expert"
+            loading="lazy"
+          />
         </div>
 
-        <div className="experience-grid">
-          {actions.map((action, index) => (
+        <div className="experience-copy">
+          <p className="section-eyebrow">Talk to our expert</p>
+          <h2 className="section-title">Guidance you can trust, from someone who knows jewellery</h2>
+          <p className="experience-lead">
+            Choosing the right piece should feel personal — not rushed. Our expert helps you
+            with design, purity, sizing and budget, so every decision feels clear and confident.
+          </p>
+          <ul className="experience-points">
+            <li>Honest advice on gold, diamond and silver pieces</li>
+            <li>Help matching styles for wedding, gifting or daily wear</li>
+            <li>Quick answers on weight, purity and custom requests</li>
+          </ul>
+          <div className="experience-actions">
             <a
-              key={action.title}
-              href="#top"
-              className="experience-card reveal"
-              style={{ transitionDelay: `${index * 70}ms` }}
+              className="btn btn-primary"
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noreferrer"
             >
-              <h3>{action.title}</h3>
-              <p>{action.text}</p>
-              <span>Continue</span>
+              Book Appointment
             </a>
-          ))}
+            <a
+              className="btn btn-outline"
+              href={whatsappHref}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Chat on WhatsApp
+            </a>
+          </div>
+          <p className="experience-note">Usually replies within a few minutes · +91 86028 55230</p>
         </div>
       </div>
     </section>

@@ -101,6 +101,7 @@ export default function AdminProducts() {
                 <th>Price</th>
                 <th>Discount</th>
                 <th>Status</th>
+                <th>Trending</th>
                 <th />
               </tr>
             </thead>
@@ -134,11 +135,18 @@ export default function AdminProducts() {
                         {product.published ? 'Live' : 'Draft'}
                       </span>
                     </td>
-                    <td className="admin-row-actions">
-                      <Link to={`/admin/products/${product.id}`}>Edit</Link>
-                      <button type="button" onClick={() => void removeProduct(product)}>
-                        Delete
-                      </button>
+                    <td>
+                      <span className={`admin-pill ${product.trending ? 'on' : 'off'}`}>
+                        {product.trending ? 'Yes' : 'No'}
+                      </span>
+                    </td>
+                    <td>
+                      <div className="admin-row-actions">
+                        <Link to={`/admin/products/${product.id}`}>Edit</Link>
+                        <button type="button" onClick={() => void removeProduct(product)}>
+                          Delete
+                        </button>
+                      </div>
                     </td>
                   </tr>
                 )

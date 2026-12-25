@@ -6,7 +6,7 @@ import './Trending.css'
 
 export default function Trending() {
   const { products, loading } = useProducts()
-  const trending = products.slice(0, 4)
+  const trending = products.filter((product) => product.trending)
 
   return (
     <section className="section trending" id="trending">
@@ -21,12 +21,15 @@ export default function Trending() {
 
         <div className="product-grid">
           {loading && <p>Loading products…</p>}
+          {!loading && trending.length === 0 && (
+            <p className="section-sub">Mark products as Trending in Admin to show them here.</p>
+          )}
           {!loading &&
             trending.map((product, index) => (
               <article
                 key={product.id}
-                className="product-card reveal"
-                style={{ transitionDelay: `${index * 80}ms` }}
+                className="product-card"
+                style={{ animationDelay: `${index * 80}ms` }}
               >
                 <Link to={`/product/${product.id}`} className="product-media">
                   <img

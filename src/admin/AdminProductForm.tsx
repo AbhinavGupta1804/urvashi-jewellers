@@ -13,12 +13,15 @@ const emptyForm: ProductInput = {
   metalType: 'Gold',
   netWeight: '',
   grossWeight: '',
+  chainDetails: '',
+  pendantDetails: '',
   materials: ['Yellow Gold'],
   sizes: ['Free Size'],
   price: 0,
   originalPrice: 0,
   images: [],
   published: true,
+  trending: false,
 }
 
 export default function AdminProductForm() {
@@ -48,12 +51,15 @@ export default function AdminProductForm() {
           metalType: product.metalType || 'Gold',
           netWeight: product.netWeight || '',
           grossWeight: product.grossWeight || '',
+          chainDetails: product.chainDetails || '',
+          pendantDetails: product.pendantDetails || '',
           materials: product.materials,
           sizes: product.sizes,
           price: product.price,
           originalPrice: product.originalPrice,
           images: product.images,
           published: product.published,
+          trending: product.trending === true,
         })
         setMaterialsText(product.materials.join(', '))
         setSizesText(product.sizes.join(', '))
@@ -197,6 +203,22 @@ export default function AdminProductForm() {
             />
           </label>
           <label>
+            Chain details (optional)
+            <input
+              value={form.chainDetails || ''}
+              onChange={(e) => updateField('chainDetails', e.target.value)}
+              placeholder="e.g. 22K Gold · 5.200 g"
+            />
+          </label>
+          <label>
+            Pendant details (optional)
+            <input
+              value={form.pendantDetails || ''}
+              onChange={(e) => updateField('pendantDetails', e.target.value)}
+              placeholder="e.g. 18K Gold · 3.110 g"
+            />
+          </label>
+          <label>
             Selling price (₹)
             <input
               type="number"
@@ -269,6 +291,15 @@ export default function AdminProductForm() {
             onChange={(e) => updateField('published', e.target.checked)}
           />
           Published on website
+        </label>
+
+        <label className="admin-check">
+          <input
+            type="checkbox"
+            checked={form.trending}
+            onChange={(e) => updateField('trending', e.target.checked)}
+          />
+          Show in Trending on homepage
         </label>
 
         {error && <p className="admin-error">{error}</p>}

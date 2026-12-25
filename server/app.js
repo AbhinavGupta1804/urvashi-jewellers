@@ -116,6 +116,8 @@ function normalizeProduct(input, existing = {}) {
       : 'Gold',
     netWeight: String(input.netWeight || existing.netWeight || '').trim(),
     grossWeight: String(input.grossWeight || existing.grossWeight || '').trim(),
+    chainDetails: String(input.chainDetails ?? existing.chainDetails ?? '').trim(),
+    pendantDetails: String(input.pendantDetails ?? existing.pendantDetails ?? '').trim(),
     materials: materials.length ? materials : [String(input.metal || existing.metal || 'Yellow Gold')],
     sizes: sizes.length ? sizes : ['Free Size'],
     price: Number.isFinite(price) ? price : existing.price || 0,
@@ -129,6 +131,14 @@ function normalizeProduct(input, existing = {}) {
           : String(input.published) === 'false'
             ? false
             : existing.published !== false,
+    trending:
+      typeof input.trending === 'boolean'
+        ? input.trending
+        : String(input.trending) === 'true'
+          ? true
+          : String(input.trending) === 'false'
+            ? false
+            : existing.trending === true,
   }
 }
 

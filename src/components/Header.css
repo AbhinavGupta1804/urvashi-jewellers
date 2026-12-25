@@ -206,11 +206,12 @@
 .mobile-menu {
   position: fixed;
   inset: 0;
-  background: rgba(28, 20, 18, 0.45);
+  z-index: 200;
+  display: flex;
+  background: rgba(28, 20, 18, 0.5);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.3s ease;
-  z-index: 120;
 }
 
 .mobile-menu.is-open {
@@ -219,12 +220,17 @@
 }
 
 .mobile-menu-panel {
+  display: flex;
+  flex-direction: column;
   width: min(20rem, 86vw);
   height: 100%;
-  background: var(--paper);
-  padding: 1.25rem;
+  padding: 1.25rem 1.25rem 1.75rem;
+  background: #faf7f2;
+  color: var(--ink);
+  box-shadow: 12px 0 40px rgba(28, 20, 18, 0.18);
   transform: translateX(-100%);
   transition: transform 0.4s var(--ease);
+  overflow-y: auto;
 }
 
 .mobile-menu.is-open .mobile-menu-panel {
@@ -235,28 +241,59 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1.5rem;
+  flex-shrink: 0;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--line);
   font-size: 0.8rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink-soft);
 }
 
-.mobile-menu ul {
+.mobile-menu-head button {
   display: grid;
-  gap: 0.35rem;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  color: var(--ink);
 }
 
-.mobile-menu a {
+.mobile-menu ul {
+  display: grid;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mobile-menu ul a {
   display: block;
-  padding: 0.7rem 0;
+  padding: 0.85rem 0;
   border-bottom: 1px solid var(--line);
   font-family: var(--font-display);
   font-size: 1.35rem;
+  color: var(--ink);
 }
 
 .mobile-menu-cta {
-  margin-top: 1.75rem;
+  margin-top: auto;
+  padding-top: 1.75rem;
+}
+
+.mobile-menu-cta .btn {
+  width: 100%;
+  justify-content: center;
+  box-sizing: border-box;
+  font-family: var(--font-body);
+  background: var(--wine);
+  color: #fff !important;
+  border-color: var(--wine);
+}
+
+.mobile-menu-cta .btn:hover {
+  background: var(--wine-deep);
+  color: #fff !important;
 }
 
 .search-toggle {

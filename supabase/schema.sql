@@ -10,18 +10,23 @@ create table if not exists public.products (
   metal_type text not null default 'Gold',
   net_weight text not null default '',
   gross_weight text not null default '',
+  chain_details text not null default '',
+  pendant_details text not null default '',
   materials text[] not null default '{}',
   sizes text[] not null default '{}',
   price numeric not null default 0,
   original_price numeric not null default 0,
   images text[] not null default '{}',
   published boolean not null default true,
+  trending boolean not null default false,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
 
 create index if not exists products_category_idx on public.products (category);
 create index if not exists products_published_idx on public.products (published);
+create index if not exists products_trending_idx on public.products (trending)
+where trending = true;
 
 grant usage on schema public to anon, authenticated, service_role;
 grant select on table public.products to anon, authenticated;

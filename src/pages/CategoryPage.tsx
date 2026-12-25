@@ -53,9 +53,25 @@ export default function CategoryPage() {
   const [mainQuery, setMainQuery] = useState('')
   const [priceMax, setPriceMax] = useState(PRICE_MAX)
   const [sortBy, setSortBy] = useState<SortOption>('newest')
+  const [filtersOpen, setFiltersOpen] = useState(() =>
+    typeof window !== 'undefined' ? window.innerWidth > 900 : false,
+  )
+
+  function handleCategorySelect(categoryName: string) {
+    setSelectedCategory(categoryName)
+    if (typeof window !== 'undefined' && window.innerWidth <= 900) {
+      setFiltersOpen(false)
+      if (window.scrollY > 100) {
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+      }
+    }
+  }
 
   useEffect(() => {
     setSelectedCategory(activeCategory?.name ?? 'All Categories')
+    if (typeof window !== 'undefined' && window.innerWidth <= 900) {
+      setFiltersOpen(false)
+    }
   }, [activeCategory?.name])
 
   const filtered = useMemo(() => {
@@ -111,8 +127,13 @@ export default function CategoryPage() {
         </div>
 
         <div className="category-layout">
-          <aside className="filter-panel">
-            <div className="filter-heading">
+          <aside className={`filter-panel${filtersOpen ? '' : ' is-collapsed'}`}>
+            <button
+              type="button"
+              className="filter-heading"
+              aria-expanded={filtersOpen}
+              onClick={() => setFiltersOpen((open) => !open)}
+            >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
                 <path
                   d="M4 6h16M7 12h10M10 18h4"
@@ -122,9 +143,27 @@ export default function CategoryPage() {
                 />
               </svg>
               <h2>Filters</h2>
-            </div>
+              <svg
+                className="filter-chevron"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden
+              >
+                <path
+                  d="M6 9l6 6 6-6"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </button>
 
-            <div className="filter-block">
+            <div className="filter-body" aria-hidden={!filtersOpen}>
+              <div className="filter-body-inner">
+                <div className="filter-block">
               <h3>Categories</h3>
               <ul className="filter-categories">
                 <li>
@@ -133,7 +172,7 @@ export default function CategoryPage() {
                       type="radio"
                       name="category"
                       checked={selectedCategory === 'All Categories'}
-                      onChange={() => setSelectedCategory('All Categories')}
+                      onChange={() => handleCategorySelect('All Categories')}
                     />
                     <span>All Categories</span>
                     <em>{products.length}</em>
@@ -146,7 +185,7 @@ export default function CategoryPage() {
                         type="radio"
                         name="category"
                         checked={selectedCategory === category.name}
-                        onChange={() => setSelectedCategory(category.name)}
+                        onChange={() => handleCategorySelect(category.name)}
                       />
                       <span>{category.name}</span>
                       <em>{counts.get(category.name) ?? 0}</em>
@@ -194,6 +233,8 @@ export default function CategoryPage() {
                   <span>₹10,000</span>
                   <strong>Up to {formatINR(priceMax)}</strong>
                 </div>
+              </div>
+            </div>
               </div>
             </div>
           </aside>

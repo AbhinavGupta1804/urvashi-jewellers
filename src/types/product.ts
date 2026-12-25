@@ -11,12 +11,15 @@ export type Product = {
   metalType: MetalType
   netWeight: string
   grossWeight: string
+  chainDetails?: string
+  pendantDetails?: string
   materials: string[]
   sizes: string[]
   price: number
   originalPrice: number
   images: string[]
   published: boolean
+  trending: boolean
   createdAt: number
   updatedAt: number
 }
@@ -30,10 +33,13 @@ export type ProductInput = {
   metalType: MetalType
   netWeight: string
   grossWeight: string
+  chainDetails?: string
+  pendantDetails?: string
   materials: string[]
   sizes: string[]
   price: number
   originalPrice: number
   images: string[]
   published: boolean
+  trending: boolean
 }

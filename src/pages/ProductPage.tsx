@@ -130,6 +130,22 @@ export default function ProductPage() {
                 <span>Gross weight</span>
                 <strong>{product.grossWeight || '—'}</strong>
               </p>
+              {product.chainDetails && (
+                <p>
+                  <span>Chain</span>
+                  <strong>{product.chainDetails}</strong>
+                </p>
+              )}
+              {product.pendantDetails && (
+                <p>
+                  <span>Pendant</span>
+                  <strong>{product.pendantDetails}</strong>
+                </p>
+              )}
+              <p>
+                <span>Exchange policy</span>
+                <strong>3-day exchange</strong>
+              </p>
             </div>
 
             {product.description && <p className="product-desc">{product.description}</p>}
@@ -218,7 +234,7 @@ export default function ProductPage() {
 
             <ul className="product-assurances">
               <li>Complimentary insured shipping</li>
-              <li>30-day satisfaction guarantee</li>
+              <li>3-day exchange policy</li>
               <li>100% secure and certified</li>
             </ul>
           </div>

@@ -26,7 +26,7 @@ export default function Footer() {
               <Link to="/category/finger-rings">Diamond</Link>
             </li>
             <li>
-              <Link to="/#categories">Wedding</Link>
+              <Link to="/category/silver">Silver</Link>
             </li>
           </ul>
         </div>
@@ -35,10 +35,7 @@ export default function Footer() {
           <h4>Help</h4>
           <ul>
             <li>
-              <Link to="/#experience">Store Locator</Link>
-            </li>
-            <li>
-              <Link to="/#experience">Book Appointment</Link>
+              <Link to="/#experience">Talk to Expert</Link>
             </li>
             <li>
               <Link to="/#assurance">Purity Guarantee</Link>
